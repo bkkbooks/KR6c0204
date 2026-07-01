@@ -1,0 +1,247 @@
+canonical_identifier: bkk:krp/KR6c0204/v1
+canonical_location: https://kanripo.org/bkk/KR6c0204/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 仁王護國般若經疏
+  identifiers:
+    alt_id:
+    - T33n1705
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T33/T33n1705.xml
+    old_id: T33n1705
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 乙
+  label: 乙
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0204_000.yaml, hash: 'sha256:c59b1a72902fe1b522a8ff68be959af8dbdfd6e936b5e7d68d2dc6bef7833597'}
+  - {seq: 1, filename: KR6c0204_001.yaml, hash: 'sha256:08d7c67bd6b54db39524dbd1cc5068722939df17635f36ca755ef9df276961fd'}
+  - {seq: 2, filename: KR6c0204_002.yaml, hash: 'sha256:f8c79221959dfda63dd94d652bcc9fffc0e30e271f5a877ffb6d58954fcc7f45'}
+  - {seq: 3, filename: KR6c0204_003.yaml, hash: 'sha256:d192368c8f1a7b86d7aea6a02f8251cd5a8ce50f28ce926518daee9d1d553f5b'}
+  - {seq: 4, filename: KR6c0204_004.yaml, hash: 'sha256:4be75f1dd5027f0de6cddf849dd819be6a3c189b81f156cbf2d5ea040a8966a8'}
+  - {seq: 5, filename: KR6c0204_005.yaml, hash: 'sha256:3821a66b2d120f6a9bd51b5d60ea921569a640940a86ec118dcabaed27aeba69'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0204_000.markers.yaml, hash: 'sha256:41f35fab8a4c8539912a75ed3a6d7869207a24a9160c5bf1a8bcbd209ec77cf0'}
+  - {seq: 1, role: markers, filename: assets/KR6c0204_001.markers.yaml, hash: 'sha256:03944a3b252a38edd2e3aa3c5384c5a221ee0da695672557ddaa60fcf07bebfd'}
+  - {seq: 2, role: markers, filename: assets/KR6c0204_002.markers.yaml, hash: 'sha256:78360724c36e8dc7b14f7988eceed4d056b0b80eb7e12bee9f02ea6e7cd33484'}
+  - {seq: 3, role: markers, filename: assets/KR6c0204_003.markers.yaml, hash: 'sha256:19edbc64cf4fc14a2c271c2c66f2fd9cf12967f73ed4089c750630338e8b7175'}
+  - {seq: 4, role: markers, filename: assets/KR6c0204_004.markers.yaml, hash: 'sha256:d5bb3cc6b2fb6099ca2406a8497b8c231853d052ec5c1c54296f1383e2609370'}
+  - {seq: 5, role: markers, filename: assets/KR6c0204_005.markers.yaml, hash: 'sha256:cbd5ce646bd23b7369fa1a06db6b83cdf6f98ed53d76e911f9454b100b3a39c1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6c0204_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 仁王護國般若經疏序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0204_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7489
+  label: 仁王護國般若經疏卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0204_T_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0204_T_001-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 1 序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0204_T_001-mulu-3
+    span:
+    - body
+    - 0
+    - 0
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0204_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 7626
+  label: 仁王護國般若經疏卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0204_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 7528
+  label: 仁王護國般若經疏卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0204_T_003-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 正宗分
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0204_T_003-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 2 觀空品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0204_T_003-mulu-3
+    span:
+    - body
+    - 5840
+    - 5840
+  label: 3 菩薩教化品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0204_T_003-mulu-4
+    span:
+    - body
+    - 5840
+    - 5840
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6c0204_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 7748
+  label: 仁王護國般若經疏卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0204_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 13961
+  label: 仁王護國般若經疏卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0204_T_005-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0204_T_005-mulu-2
+    span:
+    - body
+    - 3143
+    - 3143
+  label: 4 二諦品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0204_T_005-mulu-3
+    span:
+    - body
+    - 5061
+    - 5061
+  label: 5 護國品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0204_T_005-mulu-4
+    span:
+    - body
+    - 7352
+    - 7352
+  label: 6 散花品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0204_T_005-mulu-5
+    span:
+    - body
+    - 8134
+    - 8134
+  label: 7 受持品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0204_T_005-mulu-6
+    span:
+    - body
+    - 12843
+    - 12843
+  label: 流通分
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0204_T_005-mulu-7
+    span:
+    - body
+    - 12843
+    - 12843
+  label: 8 囑累品
+  type: mulu
+  level: 1
+hash: sha256:99c1e8a9d6388fbdc3f332875c7bf6645b2aebb485c320a4b874df706d56cdcb
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
