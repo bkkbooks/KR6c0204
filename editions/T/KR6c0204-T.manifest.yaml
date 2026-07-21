@@ -19,14 +19,14 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6c0204_000-T.yaml, hash: 'sha256:69650f3589dd66b571391673d71dbd2f456c693d0bc8925a4100923b2415cd86'}
+  - {seq: 0, filename: KR6c0204_000-T.yaml, hash: 'sha256:c3c6029e824e57b0cb2bb9bd41abfd837888faf082972e80740629dbe776a6c8'}
   - {seq: 1, filename: KR6c0204_001-T.yaml, hash: 'sha256:ee86782c9209d215ce07e3b91e5f4c39b1c707685390eaca480eef446231e8f4'}
   - {seq: 2, filename: KR6c0204_002-T.yaml, hash: 'sha256:cb2bd6d17fc6e410ec0f91f93772bb712fe9af3f7de6bedfe677ee032b080619'}
   - {seq: 3, filename: KR6c0204_003-T.yaml, hash: 'sha256:b89680a02d72a4787daae0fe2e4bf1ad0f21a94785a3b7e5d5cfe9b950cb8b00'}
   - {seq: 4, filename: KR6c0204_004-T.yaml, hash: 'sha256:7d791020d5df7b61e267bfaa24db3af8c2e7bd7db0e9554cd8b6fe73e812ef51'}
   - {seq: 5, filename: KR6c0204_005-T.yaml, hash: 'sha256:ecba76c5552532409f3d26c329bffb6cd2f534e04e816acfc66575252515cbe2'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6c0204_000-T.markers.yaml, hash: 'sha256:5d8d5071da0b85175dc23ac87af9df3becd60cbd1f904f69b5ebfab8e0939f24'}
+  - {seq: 0, role: markers, filename: assets/KR6c0204_000-T.markers.yaml, hash: 'sha256:638395db47a7f9bfda4cfd5b21e7f18db6510251a84279496eb84e030dabb0d2'}
   - {seq: 1, role: markers, filename: assets/KR6c0204_001-T.markers.yaml, hash: 'sha256:896196397d193ab20d1ca16e356d5353d7dd5ae8b21c76134d17f7f533ae25ea'}
   - {seq: 2, role: markers, filename: assets/KR6c0204_002-T.markers.yaml, hash: 'sha256:a189c90a1b0369cc4b45b4a05f55ced2d92ac96f7a7d73aaf9491c460d51f548'}
   - {seq: 3, role: markers, filename: assets/KR6c0204_003-T.markers.yaml, hash: 'sha256:5122f4399d5911ddb7160f5391de7aa635f22d3921bde5f04a4f4fb5be276484'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0204_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 仁王護國般若經疏序
@@ -233,4 +233,4 @@ table_of_contents:
   label: 8 囑累品
   type: mulu
   level: 1
-hash: sha256:18c0ee29065b37b00dcc95d9e4cf1695917303d9a7a12fef33849dde23ebc699
+hash: sha256:851420777f8263cee1b494e913d871e9d463f0b656b96316decf6315fe7cc6c6
